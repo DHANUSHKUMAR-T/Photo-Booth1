@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <title>Photo Booth</title>
+</head>
+<body class="dark-theme">
+
+<div class="email-page">
+
+    <div class="email-card">
+        <h1 class="title">📸 Photo Booth</h1>
+        <p class="subtitle">Enter email(s) to receive your captured memories 🎉</p>
+
+        <form action="/booth" method="GET" id="emailForm">
+            <div id="emailInputs">
+                <input type="email" name="emails" placeholder="Enter email address" required>
+            </div>
+
+            <div class="btn-row">
+                <button type="button" class="btn-secondary" onclick="addEmail()">➕ Add another</button>
+                <button type="submit" class="btn-start">Start Booth 🚀</button>
+            </div>
+        </form>
+
+        <p class="note">✨ You will receive 3 framed photos in your email.</p>
+    </div>
+
+</div>
+
+<script>
+    function addEmail() {
+        const input = document.createElement("input");
+        input.type = "email";
+        input.name = "emails";
+        input.placeholder = "Enter another email address";
+        input.required = true;
+        document.getElementById("emailInputs").appendChild(input);
+    }
+</script>
+
+</body>
+</html>

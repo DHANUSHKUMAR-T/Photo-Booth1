@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <title>Photo Booth</title>
+</head>
+<body class="dark-theme">
+
+<div id="flash"></div>
+
+<div class="booth-layout">
+
+    <!-- LEFT SIDE TEXT -->
+    <div class="booth-left">
+        <h1 class="booth-title">📸 Photo Booth</h1>
+        <p class="booth-subtitle">Get ready for your 3 shots!</p>
+    
+        <div class="photo-indicator" id="photoIndicator">📸 Photo 1 / 3</div>
+        <div id="countdown" class="countdown-box">3</div>
+    
+        <p class="booth-tip">✨ Tip: Smile naturally 😄</p>
+    </div>
+    
+
+    <!-- RIGHT SIDE CAMERA -->
+    <div class="booth-right">
+        <div class="camera-frame">
+            <video id="video" autoplay playsinline></video>
+            <img src="/static/assets/frames/frame1.png" class="frame-overlay">
+        </div>
+
+        <canvas id="canvas" style="display:none;"></canvas>
+    </div>
+
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+/* GLOBAL */
+body.dark-theme {
+    background: radial-gradient(circle at top, #111, #000);
+    color: white;
+    font-family: "Poppins", Arial, sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ---------------- EMAIL PAGE ---------------- */
+.email-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.email-card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 40px;
+    width: 420px;
+    text-align: center;
+    box-shadow: 0px 0px 30px rgba(0, 255, 150, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.title {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 1rem;
+    opacity: 0.8;
+    margin-bottom: 25px;
+}
+
+.note {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+/* INPUTS */
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* BUTTONS */
+.btn-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.btn-start {
+    background: linear-gradient(135deg, #00ff88, #00ccff);
+    color: black;
+}
+
+.btn-start:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 20px rgba(0, 255, 150, 0.4);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: scale(1.05);
+}
+
+/* ---------------- BOOTH PAGE ---------------- */
+.booth-layout {
+    display: flex;
+    width: 95%;
+    max-width: 1200px;
+    height: 85vh;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* LEFT SIDE */
+.booth-left {
+    flex: 1;
+    padding: 30px;
+}
+
+.booth-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.booth-subtitle {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    margin-bottom: 40px;
+}
+
+.booth-tip {
+    margin-top: 25px;
+    font-size: 1rem;
+    opacity: 0.7;
+}
+
+/* COUNTDOWN BOX */
+.countdown-box {
+    font-size: 3rem;
+    font-weight: 900;
+    padding: 30px;
+    border-radius: 18px;
+    width: 320px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.08);
+    border: 2px solid rgba(0, 255, 150, 0.3);
+    box-shadow: 0px 0px 30px rgba(0, 255, 150, 0.15);
+    line-height: 1.2;
+}
+
+
+/* RIGHT SIDE CAMERA */
+.booth-right {
+    flex: 1.3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.camera-frame {
+    position: relative;
+    width: 650px;
+    height: 450px;   /* FIXED HEIGHT */
+    border-radius: 20px;
+    overflow: hidden;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0px 0px 30px rgba(0, 200, 255, 0.2);
+}
+
+/* VIDEO FIX */
+.camera-frame video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* important */
+    transform: scaleX(-1);
+}
+
+/* FRAME FIX */
+.camera-frame .frame-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;  /* use contain for frame */
+    pointer-events: none;
+}
+
+/* FLASH EFFECT */
+#flash {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: white;
+    z-index: 9999;
+    opacity: 0.9;
+}
+/* SUCCESS PAGE */
+.success-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.success-card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 50px;
+    width: 500px;
+    text-align: center;
+    box-shadow: 0px 0px 35px rgba(0, 255, 150, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.success-title {
+    font-size: 2.3rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+    color: #00ff88;
+}
+
+.success-text {
+    font-size: 1.1rem;
+    opacity: 0.85;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.btn-home {
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(135deg, #00ff88, #00ccff);
+    color: black;
+    padding: 14px 30px;
+    border-radius: 12px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.btn-home:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 25px rgba(0, 255, 150, 0.4);
+}
+.camera-frame {
+    position: relative;
+    width: 650px;
+    height: 450px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 4px solid rgba(0, 255, 150, 0.5);
+    box-shadow: 0px 0px 30px rgba(0, 255, 150, 0.35);
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0px 0px 20px rgba(0, 255, 150, 0.25);
+    }
+    to {
+        box-shadow: 0px 0px 40px rgba(0, 255, 150, 0.6);
+    }
+}
+
+.photo-indicator {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    padding: 12px;
+    width: 250px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
